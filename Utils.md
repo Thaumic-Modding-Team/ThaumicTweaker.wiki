@@ -28,11 +28,11 @@ Apply Infusion Enchantments to IItemStacks.
 
 ```zenscript
 //mods.thaumictweaker.Utils.addInfusionEnchantment(IItemStack item, String enchantment, int level);
-mods.thaumictweaker.Utils.addInfusionEnchantment(<minecraft:iron_pickaxe>, REFINING, 4);
-mods.thaumictweaker.Utils.addInfusionEnchantment(<minecraft:diamond_sword>, ARCING, 2);
+mods.thaumictweaker.Utils.addInfusionEnchantment(<minecraft:iron_pickaxe>, "REFINING", 4);
+mods.thaumictweaker.Utils.addInfusionEnchantment(<minecraft:diamond_sword>, "ARCING", 2);
 
 //This method returns an IItemStack, so you can use it inside other methods.
-recipes.addShapeless(Utils.addInfusionEnchantment(<minecraft:iron_pickaxe>, REFINING, 4), [
+recipes.addShapeless(Utils.addInfusionEnchantment(<minecraft:iron_pickaxe>, "REFINING", 4), [
     <minecraft:iron_pickaxe>, <ore:ingotGold>
 ]);
 ```
