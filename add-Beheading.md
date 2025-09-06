@@ -53,6 +53,7 @@ recipes.addShapeless(Utils.addInfusionEnchantment(<minecraft:iron_pickaxe>, "REF
 |     INFESTED     |            chest             |     1     | **NOT IMPLEMENTED**                                                                                                                                                  |
 |    LAMPLIGHT     |     axe, pickaxe, shovel     |     1     | When breaking a block, places an invisible and intangible source of light if the light level is below 10.                                                            |
 |    VOIDFLAME     |            weapon            |     4     | (Requires Thaumic Wonders Unofficial) Gives weapons the ability to apply a true damage dot that reduces healing received by 50%. Higher ranks increase dot duration. |
+|    BEHEADING     |            weapon            |     5     | (Requires New Crimson Revelations) When certain creatures are slain, there is a chance for a head (or other applicable items) to be dropped. |
 
 ---
 
