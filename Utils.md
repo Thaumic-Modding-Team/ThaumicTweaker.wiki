@@ -84,3 +84,19 @@ var crystal2 = mods.thaumictweaker.Utils.getVisCrystal(aspect('ignis') * 100)
 //mods.thaumictweaker.Utils.getAspectPhial(AspectStack aspectStack);
 var phial = mods.thaumictweaker.Utils.getAspectPhial(aspect('ignis'))
 ```
+
+---
+
+## Collapsing Rift Drops
+Add additional items that drop when collapsing Flux Rifts.
+
+### CraftTweaker
+```zenscript
+//mods.thaumictweaker.Utils.addCollapsingRiftDrop(IItemStack item, @Optional int riftSize, @Optional float dropChance);
+mods.thaumictweaker.Utils.addCollapsingRiftDrop(<minecraft:diamond>, 100, 0.8);
+```
+### GroovyScript
+```groovy
+//mods.thaumictweaker.Utils.addCollapsingRiftDrop(IItemStack item, int riftSize, float dropChance);
+mods.thaumictweaker.Utils.addCollapsingRiftDrop(item('minecraft:diamond'), 100, 0.8)
+```
